@@ -1,0 +1,70 @@
+
+body {
+    font-family: "Poppins", sans-serif;
+
+}
+
+.hero {
+    height: 60vh;
+    background: linear-gradient(135deg, #7f00ff, #e100ff);
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+section h2 {
+    font-weight: 700;
+    color: #7f00ff;
+}
+
+.bg-light i {
+    transition: transform .3s, color .3s;
+    color: #7f00ff;
+}
+
+.bg-light i:hover {
+    transform: scale(1.2);
+    color: #e100ff;
+}
+
+
+footer {
+    background: #111;
+}
+
+footer a {
+    transition: .3s;
+}
+
+footer a:hover {
+    color: #e100ff;
+}
+
+/* Sección Proyectos */
+.project-box {
+  background: #f9f2ff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border-left: 5px solid #7f00ff;
+  transition: transform .3s, box-shadow .3s;
+}
+
+.project-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(127, 0, 255, 0.3);
+}
+
+/* Botones con estilo creativo */
+.btn-primary {
+  background-color: #7f00ff;
+  border: none;
+  transition: .3s;
+}
+
+.btn-primary:hover {
+  background-color: #e100ff;
+}
